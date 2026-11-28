@@ -108,9 +108,9 @@ This project was developed exclusively for portfolio and educational demonstrati
 
 [![animated-line](https://github.com/readme-SVG/animated-line/blob/main/STORAGE/line-svg-FFFFFF.svg)](https://github.com/readme-SVG/animated-line)
 
-## </> Developer
+## </> Developers
 
-**Developed by [Raed Mosaed](https://github.com/raedmosaed0)**
+**Developed by [Amrix](https://amrix.org/) & [Raed Mosaed](https://raed-mosaed.vercel.app/)**
 
 ---
 
